@@ -1,0 +1,171 @@
+<!doctype html>
+<html>
+    <head>
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;&display=swap')
+            *{
+                margin: 0;
+                padding
+                box-sizing: border-box;
+                font-family: "Poppins" , sans-serif;
+            }
+            html {
+                height: 100%;
+            }
+            body {
+                border-top-left-radius: 10px; 
+                background: lightblue;
+                height: 100%;
+                position: relative;
+            }
+            .app_name {
+                display: flex;
+                align-items: center;
+                height: 20px;
+                
+                margin: 0;
+            }
+            .app_name p {
+                padding: 20px;
+            }
+            .app_name h3 {
+                padding: 0;
+            
+            }
+            .menu_bar .list_bars{
+                list-style: none;
+                position: fixed;
+                font-size: 22px;
+                left: 12px;
+                padding: 0;
+                
+            }
+            .menu_bar .list_bars i{
+                padding-left: 10px;
+                padding-top: 5px;
+            }/*
+            .menu_bar .list_bars li .tooltip{
+                position: fixed;
+    
+                left: 10px;
+                font-size: 15px;
+                opacity: 0;
+                border-radius: 4px;
+                background: #fff;
+                line-height: 25px;
+                padding: 3px;
+                width: 40px;
+                display: inline;
+                transition: opacity 0.5s;
+            }*/
+            .menu_bar .list_bars li:hover .tooltip{
+                opacity: 1;
+                
+            }
+            .menu_bar .list_bars a img{
+                border-radius: 50%;
+                padding: 10px;
+            }
+            #latter-nav{
+                position: fixed;
+                bottom: 5%;
+                left: 12px;
+                horizontal-align: middle;
+                font-size: 22px;
+                
+            }
+            #latter-nav i{
+                padding: 10px;
+
+            }
+            #plane{
+                width: 300px;
+                height: 100%;
+                background: white;
+                position: absolute;
+                top: 42px;
+                left: 50px;
+                border-top-left-radius: 10px;
+            }
+            #rem-window {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                background: lightgreen;
+                z-index: -3;
+                left: 342px;
+                top: 42px;
+                border-left: 0;
+
+            }
+
+        
+        
+        </style>
+    </head>
+    <body>
+        <iframe name="plane" id="plane"></iframe>
+        <iframe name="rem-window" id="rem-window"></iframe>
+         <div class="app_name">
+                <h3> Asapp </h3>
+                <p> Syncing... </p>
+            </div>
+        <div class="whole_column">
+           
+            <nav class="menu_bar">
+                <ul class="list_bars">
+                    <li>
+                        <a href="#">
+                            <i class='bx bx-chat'></i>
+                        </a><span class="tooltip">chat</span> 
+                    </li>
+                     <li>
+                        <a href="#">
+                            <i class='bx bxl-blogger'></i>
+                        </a><span class="tooltip">blog</span> 
+                    </li>
+                     <li>
+                        <a href="#">
+                            <i class='bx bxl-twitch'></i>
+                        </a><span class="tooltip">status</span> 
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class='bx bxs-phone-call'></i>
+                        </a><span class="tooltip">calls</span> 
+                    </li>
+                     <li>
+                        <a href="{{ url_for('friend') }}" target="plane">
+                            <i class='bx bx-user-circle'></i>
+                        </a><span class="tooltip">friends</span> 
+                    </li>
+                    
+                    <div id="latter-nav">
+                        <li>
+                            <a href="#">
+                                <i class='bx bx-cog'></i>
+                            </a>
+                            <span class="tooltip"> setting </span> 
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="samson.jpg" target="sit" width="25px" height="25px">
+                            </a>
+                            <span class="tooltip"> profile </span> 
+                        </li>
+                    </div>
+                    
+
+
+                </ul>
+            </nav>
+
+          
+
+        </div>
+      
+    </body>
+
+</html>
+

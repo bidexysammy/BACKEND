@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    
+    <title>
+        Register form
+    </title>
+    </head>
+    <body>
+        <h3>
+            ASAPP IS AN INSTANT MESSAGING AND BLOGGING APP.
+        </h3>
+        <form method="GET" action="">
+            {{ form.csrf_token }}
+            <div classs="flashmessage">
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert">
+                                {{ message }}
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+            </div>
+            <header class="register">
+                <P> {{ form.username }}</P>
+                <p> {{ form.lastname }}</p>
+                <p> {{ form.dob }}</p>
+                <p> {{ form.Phonenumber }}</p>
+                <p> {{ form.email }}</p>
+                <p> {{ form.password }}</p>
+                <p> {{ form.ConfirmPassword }}</p>
+                <p> {{ form.submit}}</p>
+            </header>
+        </form>
+
+    </body>
+</html>
